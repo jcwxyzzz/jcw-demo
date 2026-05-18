@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Token KPI Monitor",
-  description: "Company-wide token KPI tracking and 7-day monitoring plan.",
+  title: "Designer Portfolio 2026",
+  description:
+    "Interactive 2026 designer portfolio concept with a full-screen showreel shell and internal lightbox panels.",
 };
 
 export default function RootLayout({
