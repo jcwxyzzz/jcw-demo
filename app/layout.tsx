@@ -13,9 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "JCW-10 Policy Rollout",
-  description:
-    "Strict short-response, explicit stop-condition, and prompt-rejection policy rollout.",
+  title: "Token Baseline Tracker",
+  description: "Issue lifecycle token baseline tracking and weekly leak summaries.",
 };
 
 export default function RootLayout({
