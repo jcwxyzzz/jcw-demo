@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## JCW token KPI monitor
 
-## Getting Started
+This app turns the earlier token-baseline dashboard into an operational KPI and
+7-day monitoring framework for company-wide issue execution. It keeps the
+baseline-versus-actual stage view, then adds closeout metrics the CTO can
+collect daily and the CEO can summarize weekly.
 
-First, run the development server:
+## What it tracks
+
+- Tokens per completed issue
+- Rework loops per issue
+- Comments per issue before done
+- Baseline versus actual token drift by lifecycle stage
+- A 7-day monitoring cadence for CTO collection and CEO reporting
+
+## Repo artifacts
+
+- `app/page.tsx` renders the KPI monitor, stage-overrun view, and weekly report
+  format.
+- `app/token-baselines.ts` keeps the sample issue dataset, KPI definitions, and
+  7-day monitoring checkpoints.
+- `docs/token-kpi-monitoring-framework.md` documents the operational rules and
+  weekly reporting flow in plain language.
+- `docs/delegation-template.md` keeps the delegation I/O template from the
+  earlier workflow work.
+
+## Collection method
+
+The intended operating path is lightweight:
+
+1. Record stage token totals when an issue closes.
+2. Count review-to-execution returns as rework loops.
+3. Count human comments on the issue thread before done.
+4. Roll those values into the weekly summary once per day during the 7-day loop.
+
+## Getting started
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` to review the KPI monitor locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Verification
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+```
