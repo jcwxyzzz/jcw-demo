@@ -1,3 +1,9 @@
+## JCW token-lean operating artifacts
+
+This repo now carries the company token-lean rollout artifact for `JCW-19`.
+
+- Operating standard: `docs/company-token-lean-operating-standard-v1.md`
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
