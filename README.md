@@ -1,12 +1,10 @@
-## JCW-10 rollout demo
+## JCW-12 delegation playbook demo
 
-This app renders the strict short-response and stop-condition policy for
-`JCW-10`. The page includes:
+This app renders the delegation template and clarification-cap rule for `JCW-12`.
 
-- concise-response defaults
-- required execution stop conditions
-- rejection criteria for unbounded requests
-- three before/after prompt conversions
+The repo artifact for reuse in issue descriptions and comments lives at:
+
+- `docs/delegation-template.md`
 
 ## Getting started
 
@@ -16,11 +14,15 @@ Run the development server:
 npm run dev
 ```
 
-Open `http://localhost:3000` to review the rollout page.
+Open `http://localhost:3000` to review the delegation playbook page.
+
+## Delegation rules
+
+- Every handoff must include `Input`, `Output`, `Done`, `Owner`, and `ETA`.
+- Clarifications are capped at one round.
+- If one round is not enough, split the work into child tasks instead of extending the thread.
 
 ## Verification
-
-Use the smallest proof for this issue:
 
 ```bash
 npm run build

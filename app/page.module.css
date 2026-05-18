@@ -1,7 +1,6 @@
 .page {
   --ink: #1d1a16;
   --muted: #5f5a54;
-  --sand: #f5efe4;
   --card: rgba(255, 250, 241, 0.78);
   --line: rgba(77, 58, 34, 0.14);
   --accent: #b6542d;
@@ -54,7 +53,7 @@
 }
 
 .hero h1 {
-  max-width: 10ch;
+  max-width: 12ch;
   font-size: clamp(3rem, 7vw, 5.6rem);
   line-height: 0.95;
   letter-spacing: -0.06em;
@@ -123,11 +122,21 @@
   letter-spacing: -0.04em;
 }
 
-.policyGrid,
+.policyGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .examples {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
+}
+
+.examplesSingle {
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 .policyCard,
@@ -162,6 +171,7 @@
 
 .rejectionCard {
   padding: 8px;
+  margin-top: 16px;
 }
 
 .rejectionRow {
@@ -209,6 +219,14 @@
   padding: 16px;
   border-radius: 18px;
   background: rgba(255, 247, 235, 0.9);
+}
+
+.templateBlock {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-family: var(--font-geist-mono);
+  font-size: 0.94rem;
+  line-height: 1.75;
 }
 
 @media (max-width: 980px) {
