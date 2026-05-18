@@ -1,7 +1,9 @@
 ## JCW token KPI monitor
 
-This app turns the earlier token-baseline idea into an operational KPI and
-7-day monitoring framework for company-wide issue execution.
+This app turns the earlier token-baseline dashboard into an operational KPI and
+7-day monitoring framework for company-wide issue execution. It keeps the
+baseline-versus-actual stage view, then adds closeout metrics the CTO can
+collect daily and the CEO can summarize weekly.
 
 ## What it tracks
 
@@ -11,13 +13,18 @@ This app turns the earlier token-baseline idea into an operational KPI and
 - Baseline versus actual token drift by lifecycle stage
 - A 7-day monitoring cadence for CTO collection and CEO reporting
 
-## Collection method
+## Repo artifacts
 
+- `app/page.tsx` renders the KPI monitor, stage-overrun view, and weekly report
+  format.
 - `app/token-baselines.ts` keeps the sample issue dataset, KPI definitions, and
   7-day monitoring checkpoints.
-- `app/page.tsx` renders the dashboard, weekly leak view, and reporting format.
 - `docs/token-kpi-monitoring-framework.md` documents the operational rules and
   weekly reporting flow in plain language.
+- `docs/delegation-template.md` keeps the delegation I/O template from the
+  earlier workflow work.
+
+## Collection method
 
 The intended operating path is lightweight:
 
